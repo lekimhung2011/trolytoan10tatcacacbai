@@ -1,0 +1,81 @@
+@import "tailwindcss";
+@import "katex/dist/katex.min.css";
+
+@layer base {
+  :root {
+    --font-display: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    --font-sans: 'DM Sans', system-ui, -apple-system, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #f8fafc;
+    color: #0f172a;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-mono {
+    font-family: var(--font-mono);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Clean KaTeX containment so long formulas scroll horizontally instead of overflowing layout */
+.math-prose .katex-display {
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 0.5rem 0.25rem;
+  margin: 0.65rem 0;
+}
+
+.math-prose .katex {
+  font-size: 1.04em;
+}
+
+.math-prose p {
+  margin-bottom: 0.55rem;
+  line-height: 1.65;
+}
+
+.math-prose p:last-child {
+  margin-bottom: 0;
+}
+
+.math-prose ul,
+.math-prose ol {
+  margin: 0.5rem 0 0.65rem 1.25rem;
+}
+
+.math-prose li {
+  margin-bottom: 0.3rem;
+  line-height: 1.6;
+}
+
+.math-prose strong {
+  font-weight: 600;
+  color: #0f172a;
+}
+
+.math-prose h3,
+.math-prose h4 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  color: #0f172a;
+  margin-top: 0.85rem;
+  margin-bottom: 0.35rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

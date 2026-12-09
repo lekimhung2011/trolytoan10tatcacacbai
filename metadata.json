@@ -1,0 +1,8 @@
+{
+  "name": "Trợ lý Toán 10 KNTT",
+  "description": "Ứng dụng trợ lý học Toán lớp 10 theo bộ sách giáo khoa Kết nối tri thức với cuộc sống (KNTT), hỗ trợ gợi ý giải bài tập từng bước với LaTeX và luyện tập trắc nghiệm.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
